@@ -3,7 +3,7 @@
 <h1 align="center">Karan Manjare</h1>
 
 <p align="center">
-  Full-stack developer building web applications with <b>Spring Boot</b> and <b>React</b>.<br>
+  Full-stack developer<br>
   Focused on backend architecture, API design, databases, and scalable systems.<br><br>
   Also a game developer experimenting with gameplay mechanics and interactive systems.<br>
   Always building, learning, and improving.
